@@ -1,0 +1,25 @@
+{
+  "preferredCylinder": "I6",
+  "choiceSet": [
+    {
+      "modelName": "E53",
+      "cylinderType": "I6",
+      "brandName": "MB",
+      "horsepower": 429,
+      "price": 104210,
+      "amountCanCarry": 5
+    },
+    {
+      "modelName": "M4",
+      "cylinderType": "I6",
+      "brandName": "BMW",
+      "horsepower": 453,
+      "price": 105000,
+      "amountCanCarry": 5
+    }
+  ],
+  "preferredHorsepower": 420,
+  "preferredBrand": "MB",
+  "preferredSize": 5,
+  "preferredPrice": 105000
+}
